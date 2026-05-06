@@ -1,0 +1,6 @@
+{
+  "name": "Sujify Billing Pro",
+  "description": "Professional offline billing and invoice management app with local data persistence, unit conversions (kg/liter/piece), and PDF printing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
